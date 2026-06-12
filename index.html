@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youth Roster Lab</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <div class="brand-mark">YR</div>
+        <div>
+          <h1>Youth Roster Lab</h1>
+          <p id="yearLabel">2026</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="continueBtn" class="ghost hidden" type="button">Continue</button>
+        <button id="translateBtn" class="ghost" type="button">PT</button>
+        <button id="exportBtn" class="ghost hidden" type="button">Export</button>
+        <label class="file-button">
+          <input id="importInput" type="file" accept="application/json">
+          <span>Import</span>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <section id="setupScreen" class="screen active">
+        <div class="setup-grid">
+          <section class="panel team-pool-panel">
+            <div class="panel-head">
+              <div>
+                <h2 id="teamPoolTitle">Team pool</h2>
+                <p id="teamPoolMeta"></p>
+              </div>
+              <button id="selectLeagueBtn" type="button" class="ghost small">League</button>
+            </div>
+            <div class="filters">
+              <input id="teamSearch" type="search" placeholder="Search clubs">
+              <select id="leagueFilter"></select>
+            </div>
+            <div id="teamPool" class="team-pool"></div>
+          </section>
+
+          <section class="panel selected-panel">
+            <div class="panel-head">
+              <div>
+                <h2 id="selectedTitle">Selected</h2>
+                <p id="selectedMeta">0 teams</p>
+              </div>
+              <button id="clearSelectionBtn" type="button" class="ghost small">Clear</button>
+            </div>
+            <div id="selectedTeams" class="selected-list"></div>
+          </section>
+
+          <section class="panel setup-options-panel">
+            <div class="panel-head">
+              <div>
+                <h2 id="setupOptionsTitle">Setup</h2>
+                <p id="setupOptionsMeta">Create or load a save</p>
+              </div>
+            </div>
+
+            <fieldset class="option-group">
+              <legend id="generationLegend">Generation mode</legend>
+              <label>
+                <input type="radio" name="generationMode" value="known" checked>
+                <span id="knownModeLabel">Known data + generated missing players</span>
+              </label>
+              <label>
+                <input type="radio" name="generationMode" value="fresh">
+                <span id="freshModeLabel">Create all players from scratch</span>
+              </label>
+            </fieldset>
+
+            <form id="customTeamForm" class="custom-form">
+              <h3 id="customTeamTitle">New team</h3>
+              <input id="customName" type="text" placeholder="Club name" required>
+              <div class="two-col">
+                <input id="customCountry" type="text" placeholder="Country" required>
+                <input id="customLeague" type="text" placeholder="League" required>
+              </div>
+              <div class="two-col">
+                <label>
+                  <span id="customYouthLabel">Youth</span>
+                  <input id="customYouth" type="number" min="1" max="7" value="3">
+                </label>
+                <label>
+                  <span id="customDevLabel">Development</span>
+                  <input id="customDevelopment" type="number" min="1" max="7" value="3">
+                </label>
+              </div>
+              <button type="submit" class="secondary">Add team</button>
+            </form>
+
+            <div class="setup-actions">
+              <button id="buildSetupBtn" type="button" class="primary">Build setup</button>
+              <button id="demoBtn" type="button" class="secondary">Quick demo</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="mainScreen" class="screen">
+        <nav class="main-toolbar">
+          <div class="toolbar-left">
+            <button id="ageYearBtn" type="button" class="primary">+ 1 year</button>
+            <span id="saveStatus" class="save-status">Saved locally</span>
+          </div>
+          <div class="view-tabs" role="tablist">
+            <button class="view-tab active" data-view="rosters" type="button">Rosters</button>
+            <button class="view-tab" data-view="transfers" type="button">Transfers</button>
+            <button class="view-tab" data-view="simulation" type="button">Simulation</button>
+            <button class="view-tab" data-view="search" type="button">Search</button>
+          </div>
+        </nav>
+
+        <div id="teamTabs" class="team-tabs"></div>
+
+        <section id="rostersView" class="view active">
+          <div class="workspace-grid">
+            <aside class="panel team-settings">
+              <div id="activeTeamCrest" class="large-crest">YR</div>
+              <h2 id="activeTeamName">Team</h2>
+              <p id="activeTeamLeague">League</p>
+              <label>
+                <span id="teamYouthLabel">Youth level</span>
+                <input id="teamYouthInput" type="number" min="1" max="7">
+              </label>
+              <label>
+                <span id="teamDevLabel">Development level</span>
+                <input id="teamDevInput" type="number" min="1" max="7">
+              </label>
+              <button id="saveTeamSettingsBtn" type="button" class="secondary">Save levels</button>
+            </aside>
+
+            <section class="panel roster-panel">
+              <div class="panel-head roster-head">
+                <div>
+                  <h2 id="rosterTitle">Roster</h2>
+                  <p id="rosterMeta"></p>
+                </div>
+                <div class="roster-actions">
+                  <select id="rosterSelect"></select>
+                  <select id="rosterSortField"></select>
+                  <select id="rosterSortDir"></select>
+                  <button id="autoAddBtn" type="button" class="secondary">Auto add</button>
+                  <button id="manualAddBtn" type="button" class="secondary">Manual add</button>
+                </div>
+              </div>
+              <div class="filters">
+                <input id="playerSearch" type="search" placeholder="Search players">
+                <select id="positionFilter"></select>
+              </div>
+              <div id="playerTable" class="player-table"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="transfersView" class="view">
+          <section class="panel transfer-panel">
+            <div class="panel-head">
+              <div>
+                <h2 id="transferTitle">Transfer player</h2>
+                <p id="transferMeta">Move youth or professional players between selected teams.</p>
+              </div>
+            </div>
+            <div class="transfer-grid">
+              <label>
+                <span id="transferPlayerLabel">Player</span>
+                <select id="transferPlayerSelect"></select>
+              </label>
+              <label>
+                <span id="transferTeamLabel">Destination</span>
+                <select id="transferTeamSelect"></select>
+              </label>
+              <button id="transferBtn" type="button" class="primary">Transfer</button>
+            </div>
+            <div id="transferList" class="transfer-list"></div>
+          </section>
+        </section>
+
+        <section id="simulationView" class="view">
+          <section class="panel simulation-panel">
+            <div class="panel-head">
+              <div>
+                <h2 id="simulationTitle">League simulation</h2>
+                <p id="simulationMeta">Run U23 or U19 seasons with player reports.</p>
+              </div>
+              <div class="simulation-actions">
+                <select id="simulationRoster">
+                  <option value="u23">U23</option>
+                  <option value="u19">U19</option>
+                </select>
+                <button id="runSimulationBtn" type="button" class="primary">Run simulation</button>
+              </div>
+            </div>
+            <div class="filters">
+              <input id="reportSearch" type="search" placeholder="Search reports by player name">
+            </div>
+            <div id="simulationOutput" class="simulation-output"></div>
+          </section>
+        </section>
+
+        <section id="searchView" class="view">
+          <section class="panel search-panel">
+            <div class="panel-head">
+              <div>
+                <h2 id="searchTitle">Player search</h2>
+                <p id="searchMeta">Filter every selected roster at once.</p>
+              </div>
+            </div>
+            <div class="search-filters">
+              <label>
+                <span id="searchNameLabel">Name</span>
+                <input id="globalSearchName" type="search" placeholder="Search players">
+              </label>
+              <label>
+                <span id="searchQualityLabel">Quality</span>
+                <select id="globalQualityFilter"></select>
+              </label>
+              <label>
+                <span id="searchStarsLabel">Minimum stars</span>
+                <select id="globalQualityStars"></select>
+              </label>
+              <label>
+                <span id="searchAgeMinLabel">Min age</span>
+                <input id="globalAgeMin" type="number" min="6" max="35" placeholder="6">
+              </label>
+              <label>
+                <span id="searchAgeMaxLabel">Max age</span>
+                <input id="globalAgeMax" type="number" min="6" max="35" placeholder="35">
+              </label>
+              <label>
+                <span id="searchOvrMinLabel">Min OVR</span>
+                <input id="globalOvrMin" type="number" min="0" max="99" placeholder="0">
+              </label>
+              <label>
+                <span id="searchOvrMaxLabel">Max OVR</span>
+                <input id="globalOvrMax" type="number" min="0" max="99" placeholder="99">
+              </label>
+              <label>
+                <span id="searchPotentialMinLabel">Min potential</span>
+                <input id="globalPotentialMin" type="number" min="0" max="99" placeholder="0">
+              </label>
+              <label>
+                <span id="searchPotentialMaxLabel">Max potential</span>
+                <input id="globalPotentialMax" type="number" min="0" max="99" placeholder="99">
+              </label>
+              <label>
+                <span id="searchSortLabel">Sort by</span>
+                <select id="globalSortField"></select>
+              </label>
+              <label>
+                <span id="searchSortDirLabel">Direction</span>
+                <select id="globalSortDir"></select>
+              </label>
+            </div>
+            <div id="searchResults" class="search-results"></div>
+          </section>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="playerDialog" class="player-dialog">
+    <form id="playerForm" method="dialog">
+      <div class="dialog-head">
+        <h2 id="playerDialogTitle">Player</h2>
+        <button id="closeDialogBtn" type="button" class="icon-button" aria-label="Close">x</button>
+      </div>
+      <input type="hidden" id="playerId">
+      <div class="form-grid">
+        <label>
+          <span id="playerNameLabel">Name</span>
+          <input id="playerNameInput" type="text" required>
+        </label>
+        <label>
+          <span id="playerNationalityLabel">Nationality</span>
+          <input id="playerNationalityInput" type="text" required>
+        </label>
+        <label>
+          <span id="playerAgeLabel">Age</span>
+          <input id="playerAgeInput" type="number" min="6" max="35" required>
+        </label>
+        <label>
+          <span id="playerPositionsLabel">Positions</span>
+          <input id="playerPositionsInput" type="text" placeholder="DM, CM" required>
+        </label>
+        <label>
+          <span id="playerHeightLabel">Height</span>
+          <input id="playerHeightInput" type="number" min="120" max="215" required>
+        </label>
+        <label>
+          <span id="playerFootLabel">Foot</span>
+          <select id="playerFootInput">
+            <option value="Right">Right</option>
+            <option value="Left">Left</option>
+            <option value="Both">Both</option>
+          </select>
+        </label>
+        <label>
+          <span id="playerOvrLabel">OVR</span>
+          <input id="playerOvrInput" type="number" min="0" max="99" required>
+        </label>
+        <label>
+          <span id="playerPotentialLabel">Potential</span>
+          <input id="playerPotentialInput" type="number" min="0" max="99" required>
+        </label>
+      </div>
+      <label>
+        <span id="playerQualitiesLabel">Qualities</span>
+        <textarea id="playerQualitiesInput" rows="4" placeholder="Dribbling:4, Pace:3"></textarea>
+      </label>
+      <label>
+        <span id="playerTraitsLabel">Development tags</span>
+        <input id="playerTraitsInput" type="text" placeholder="Late bloomer, False positive, Goat">
+      </label>
+      <div class="dialog-actions">
+        <button id="deletePlayerBtn" type="button" class="danger">Delete</button>
+        <button id="promotePlayerBtn" type="button" class="secondary">Send professional</button>
+        <button type="submit" class="primary">Save player</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="playerDetailDialog" class="detail-dialog">
+    <div class="detail-shell">
+      <div class="dialog-head">
+        <h2 id="playerDetailTitle">Player detail</h2>
+        <button id="closeDetailBtn" type="button" class="icon-button" aria-label="Close">x</button>
+      </div>
+      <div id="playerDetailContent"></div>
+    </div>
+  </dialog>
+
+  <script src="data/seed-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

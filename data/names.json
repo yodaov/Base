@@ -1,0 +1,681 @@
+{
+  "updatedAt": "2026-06-12",
+  "nationalities": {
+    "England": {
+      "firstNames": [
+        "Oliver",
+        "Harry",
+        "Noah",
+        "Jack",
+        "Leo",
+        "Mason",
+        "Jude",
+        "Alfie",
+        "Archie",
+        "Theo"
+      ],
+      "surnames": [
+        "Smith",
+        "Johnson",
+        "Williams",
+        "Brown",
+        "Taylor",
+        "Wilson",
+        "Davies",
+        "Walker",
+        "Robinson",
+        "Clarke"
+      ]
+    },
+    "Spain": {
+      "firstNames": [
+        "Pablo",
+        "Hugo",
+        "Mateo",
+        "Iker",
+        "Alejandro",
+        "Diego",
+        "Nico",
+        "Marc",
+        "Sergio",
+        "Javier"
+      ],
+      "surnames": [
+        "Garcia",
+        "Rodriguez",
+        "Gonzalez",
+        "Fernandez",
+        "Lopez",
+        "Martinez",
+        "Sanchez",
+        "Perez",
+        "Romero",
+        "Torres"
+      ]
+    },
+    "Italy": {
+      "firstNames": [
+        "Lorenzo",
+        "Matteo",
+        "Leonardo",
+        "Alessandro",
+        "Tommaso",
+        "Gabriele",
+        "Riccardo",
+        "Davide",
+        "Nicolo",
+        "Samuele"
+      ],
+      "surnames": [
+        "Rossi",
+        "Russo",
+        "Ferrari",
+        "Esposito",
+        "Bianchi",
+        "Romano",
+        "Colombo",
+        "Ricci",
+        "Marino",
+        "Greco"
+      ]
+    },
+    "Germany": {
+      "firstNames": [
+        "Lukas",
+        "Finn",
+        "Noah",
+        "Leon",
+        "Paul",
+        "Elias",
+        "Jonas",
+        "Felix",
+        "Emil",
+        "Max"
+      ],
+      "surnames": [
+        "Muller",
+        "Schmidt",
+        "Schneider",
+        "Fischer",
+        "Weber",
+        "Meyer",
+        "Wagner",
+        "Becker",
+        "Hoffmann",
+        "Schulz"
+      ]
+    },
+    "France": {
+      "firstNames": [
+        "Lucas",
+        "Hugo",
+        "Jules",
+        "Theo",
+        "Enzo",
+        "Nolan",
+        "Raphael",
+        "Mathis",
+        "Ethan",
+        "Kylian"
+      ],
+      "surnames": [
+        "Martin",
+        "Bernard",
+        "Dubois",
+        "Thomas",
+        "Robert",
+        "Richard",
+        "Petit",
+        "Durand",
+        "Leroy",
+        "Moreau"
+      ]
+    },
+    "Portugal": {
+      "firstNames": [
+        "Joao",
+        "Diogo",
+        "Tiago",
+        "Tomas",
+        "Miguel",
+        "Goncalo",
+        "Afonso",
+        "Rafael",
+        "Dinis",
+        "Martim"
+      ],
+      "surnames": [
+        "Silva",
+        "Santos",
+        "Ferreira",
+        "Pereira",
+        "Costa",
+        "Oliveira",
+        "Rodrigues",
+        "Martins",
+        "Sousa",
+        "Fernandes"
+      ]
+    },
+    "Netherlands": {
+      "firstNames": [
+        "Daan",
+        "Sem",
+        "Luca",
+        "Milan",
+        "Noah",
+        "Levi",
+        "Jesse",
+        "Finn",
+        "Mees",
+        "Stijn"
+      ],
+      "surnames": [
+        "De Jong",
+        "Jansen",
+        "De Vries",
+        "Van Dijk",
+        "Bakker",
+        "Visser",
+        "Smit",
+        "Meijer",
+        "Bos",
+        "Mulder"
+      ]
+    },
+    "Belgium": {
+      "firstNames": [
+        "Arthur",
+        "Louis",
+        "Liam",
+        "Noah",
+        "Lucas",
+        "Milan",
+        "Victor",
+        "Adam",
+        "Nolan",
+        "Mathis"
+      ],
+      "surnames": [
+        "Peeters",
+        "Janssens",
+        "Maes",
+        "Jacobs",
+        "Mertens",
+        "Willems",
+        "Claes",
+        "Goossens",
+        "Wouters",
+        "Vermeulen"
+      ]
+    },
+    "Brazil": {
+      "firstNames": [
+        "Gabriel",
+        "Lucas",
+        "Matheus",
+        "Pedro",
+        "Joao",
+        "Rafael",
+        "Vitor",
+        "Caio",
+        "Bruno",
+        "Thiago"
+      ],
+      "surnames": [
+        "Silva",
+        "Santos",
+        "Oliveira",
+        "Souza",
+        "Rodrigues",
+        "Ferreira",
+        "Alves",
+        "Pereira",
+        "Lima",
+        "Gomes"
+      ]
+    },
+    "Argentina": {
+      "firstNames": [
+        "Mateo",
+        "Santiago",
+        "Benjamin",
+        "Thiago",
+        "Lautaro",
+        "Tomas",
+        "Valentin",
+        "Franco",
+        "Nicolas",
+        "Facundo"
+      ],
+      "surnames": [
+        "Gonzalez",
+        "Rodriguez",
+        "Fernandez",
+        "Lopez",
+        "Martinez",
+        "Perez",
+        "Sanchez",
+        "Romero",
+        "Diaz",
+        "Alvarez"
+      ]
+    },
+    "Uruguay": {
+      "firstNames": [
+        "Agustin",
+        "Santiago",
+        "Mateo",
+        "Facundo",
+        "Joaquin",
+        "Bruno",
+        "Matias",
+        "Ignacio",
+        "Emiliano",
+        "Lucas"
+      ],
+      "surnames": [
+        "Rodriguez",
+        "Gonzalez",
+        "Martinez",
+        "Silva",
+        "Perez",
+        "Garcia",
+        "Fernandez",
+        "Lopez",
+        "Pereira",
+        "Sosa"
+      ]
+    },
+    "Colombia": {
+      "firstNames": [
+        "Santiago",
+        "Samuel",
+        "Juan",
+        "Mateo",
+        "Nicolas",
+        "Sebastian",
+        "Tomas",
+        "Emiliano",
+        "Daniel",
+        "David"
+      ],
+      "surnames": [
+        "Rodriguez",
+        "Martinez",
+        "Garcia",
+        "Lopez",
+        "Gonzalez",
+        "Hernandez",
+        "Sanchez",
+        "Ramirez",
+        "Torres",
+        "Diaz"
+      ]
+    },
+    "Mexico": {
+      "firstNames": [
+        "Santiago",
+        "Mateo",
+        "Sebastian",
+        "Leonardo",
+        "Emiliano",
+        "Diego",
+        "Miguel",
+        "Angel",
+        "Gael",
+        "Iker"
+      ],
+      "surnames": [
+        "Hernandez",
+        "Garcia",
+        "Martinez",
+        "Lopez",
+        "Gonzalez",
+        "Perez",
+        "Rodriguez",
+        "Sanchez",
+        "Ramirez",
+        "Cruz"
+      ]
+    },
+    "USA": {
+      "firstNames": [
+        "Ethan",
+        "Mason",
+        "Logan",
+        "Aiden",
+        "Caleb",
+        "Carter",
+        "Jayden",
+        "Luke",
+        "Wyatt",
+        "Owen"
+      ],
+      "surnames": [
+        "Johnson",
+        "Smith",
+        "Miller",
+        "Davis",
+        "Wilson",
+        "Anderson",
+        "Moore",
+        "Jackson",
+        "Martin",
+        "Thompson"
+      ]
+    },
+    "Canada": {
+      "firstNames": [
+        "Liam",
+        "Noah",
+        "Ethan",
+        "Lucas",
+        "Leo",
+        "William",
+        "Benjamin",
+        "Owen",
+        "Theo",
+        "Nathan"
+      ],
+      "surnames": [
+        "Smith",
+        "Brown",
+        "Tremblay",
+        "Martin",
+        "Roy",
+        "Wilson",
+        "MacDonald",
+        "Taylor",
+        "Campbell",
+        "Anderson"
+      ]
+    },
+    "Nigeria": {
+      "firstNames": [
+        "Chinedu",
+        "Ifeanyi",
+        "Emeka",
+        "Tobi",
+        "Victor",
+        "Samuel",
+        "Kelechi",
+        "Musa",
+        "Daniel",
+        "Femi"
+      ],
+      "surnames": [
+        "Okafor",
+        "Adebayo",
+        "Eze",
+        "Balogun",
+        "Okonkwo",
+        "Nwankwo",
+        "Adeyemi",
+        "Ibrahim",
+        "Ojo",
+        "Uche"
+      ]
+    },
+    "Ghana": {
+      "firstNames": [
+        "Kwame",
+        "Kofi",
+        "Yaw",
+        "Kojo",
+        "Emmanuel",
+        "Daniel",
+        "Isaac",
+        "Joseph",
+        "Abdul",
+        "Prince"
+      ],
+      "surnames": [
+        "Mensah",
+        "Owusu",
+        "Boateng",
+        "Asante",
+        "Osei",
+        "Addo",
+        "Agyeman",
+        "Appiah",
+        "Acheampong",
+        "Darko"
+      ]
+    },
+    "Senegal": {
+      "firstNames": [
+        "Moussa",
+        "Ibrahima",
+        "Cheikh",
+        "Pape",
+        "Mamadou",
+        "Abdoulaye",
+        "Lamine",
+        "Amadou",
+        "Saliou",
+        "Ousmane"
+      ],
+      "surnames": [
+        "Diop",
+        "Ndiaye",
+        "Fall",
+        "Gueye",
+        "Sarr",
+        "Ba",
+        "Diallo",
+        "Faye",
+        "Cisse",
+        "Sow"
+      ]
+    },
+    "Ivory Coast": {
+      "firstNames": [
+        "Yao",
+        "Kouadio",
+        "Ibrahim",
+        "Jean",
+        "Koffi",
+        "Serge",
+        "Wilfried",
+        "Adama",
+        "Mamadou",
+        "Armand"
+      ],
+      "surnames": [
+        "Kone",
+        "Traore",
+        "Coulibaly",
+        "Kouassi",
+        "Yao",
+        "Diallo",
+        "Bamba",
+        "Toure",
+        "Fofana",
+        "Zaha"
+      ]
+    },
+    "Morocco": {
+      "firstNames": [
+        "Youssef",
+        "Amine",
+        "Anas",
+        "Mehdi",
+        "Ilyas",
+        "Omar",
+        "Adam",
+        "Rayan",
+        "Bilal",
+        "Nassim"
+      ],
+      "surnames": [
+        "El Idrissi",
+        "Benali",
+        "Haddad",
+        "Ait Taleb",
+        "Bennani",
+        "Fassi",
+        "Ziani",
+        "Amrani",
+        "Bouzid",
+        "Rahimi"
+      ]
+    },
+    "Algeria": {
+      "firstNames": [
+        "Mohamed",
+        "Yacine",
+        "Rayan",
+        "Islam",
+        "Anis",
+        "Sofiane",
+        "Karim",
+        "Nadir",
+        "Ilyes",
+        "Bilal"
+      ],
+      "surnames": [
+        "Boudiaf",
+        "Mansouri",
+        "Benzema",
+        "Haddad",
+        "Saidi",
+        "Belkacem",
+        "Meziane",
+        "Ait Ahmed",
+        "Brahimi",
+        "Mahrez"
+      ]
+    },
+    "Japan": {
+      "firstNames": [
+        "Haruto",
+        "Yuto",
+        "Sota",
+        "Ren",
+        "Daiki",
+        "Kaito",
+        "Riku",
+        "Takumi",
+        "Hiroto",
+        "Minato"
+      ],
+      "surnames": [
+        "Sato",
+        "Suzuki",
+        "Takahashi",
+        "Tanaka",
+        "Watanabe",
+        "Ito",
+        "Yamamoto",
+        "Nakamura",
+        "Kobayashi",
+        "Kato"
+      ]
+    },
+    "South Korea": {
+      "firstNames": [
+        "Min-jun",
+        "Seo-jun",
+        "Ji-ho",
+        "Do-yun",
+        "Ha-jun",
+        "Ju-won",
+        "Si-woo",
+        "Ye-jun",
+        "Jun-seo",
+        "Hyun-woo"
+      ],
+      "surnames": [
+        "Kim",
+        "Lee",
+        "Park",
+        "Choi",
+        "Jung",
+        "Kang",
+        "Cho",
+        "Yoon",
+        "Jang",
+        "Lim"
+      ]
+    },
+    "Turkey": {
+      "firstNames": [
+        "Emir",
+        "Yusuf",
+        "Eren",
+        "Arda",
+        "Kerem",
+        "Mert",
+        "Burak",
+        "Can",
+        "Kaan",
+        "Umut"
+      ],
+      "surnames": [
+        "Yilmaz",
+        "Kaya",
+        "Demir",
+        "Celik",
+        "Sahin",
+        "Yildiz",
+        "Aydin",
+        "Ozturk",
+        "Arslan",
+        "Koc"
+      ]
+    },
+    "Serbia": {
+      "firstNames": [
+        "Luka",
+        "Stefan",
+        "Nikola",
+        "Marko",
+        "Aleksa",
+        "Milan",
+        "Dusan",
+        "Vuk",
+        "Filip",
+        "Uros"
+      ],
+      "surnames": [
+        "Jovanovic",
+        "Petrovic",
+        "Nikolic",
+        "Markovic",
+        "Djordjevic",
+        "Stojanovic",
+        "Ilic",
+        "Pavlovic",
+        "Savic",
+        "Popovic"
+      ]
+    },
+    "Croatia": {
+      "firstNames": [
+        "Luka",
+        "Ivan",
+        "Marko",
+        "Mateo",
+        "Josip",
+        "Ante",
+        "Karlo",
+        "Leon",
+        "Niko",
+        "Roko"
+      ],
+      "surnames": [
+        "Horvat",
+        "Kovac",
+        "Babic",
+        "Maric",
+        "Novak",
+        "Jurisic",
+        "Vidovic",
+        "Tomic",
+        "Knezevic",
+        "Petrovic"
+      ]
+    }
+  }
+}

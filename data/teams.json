@@ -1,0 +1,2180 @@
+{
+    "updatedAt":  "2026-06-12",
+    "sources":  [
+                    "https://en.wikipedia.org/wiki/UEFA_coefficient",
+                    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+                    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+                    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
+                    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
+                    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga",
+                    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Eredivisie",
+                    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League",
+                    "https://www.transfermarkt.com/"
+                ],
+    "leagues":  [
+                    {
+                        "id":  "eng-premier-league",
+                        "country":  "England",
+                        "name":  "Premier League",
+                        "rank":  1
+                    },
+                    {
+                        "id":  "ita-serie-a",
+                        "country":  "Italy",
+                        "name":  "Serie A",
+                        "rank":  2
+                    },
+                    {
+                        "id":  "esp-la-liga",
+                        "country":  "Spain",
+                        "name":  "La Liga",
+                        "rank":  3
+                    },
+                    {
+                        "id":  "ger-bundesliga",
+                        "country":  "Germany",
+                        "name":  "Bundesliga",
+                        "rank":  4
+                    },
+                    {
+                        "id":  "fra-ligue-1",
+                        "country":  "France",
+                        "name":  "Ligue 1",
+                        "rank":  5
+                    },
+                    {
+                        "id":  "por-primeira-liga",
+                        "country":  "Portugal",
+                        "name":  "Primeira Liga",
+                        "rank":  6
+                    },
+                    {
+                        "id":  "bel-pro-league",
+                        "country":  "Belgium",
+                        "name":  "Belgian Pro League",
+                        "rank":  7
+                    },
+                    {
+                        "id":  "ned-eredivisie",
+                        "country":  "Netherlands",
+                        "name":  "Eredivisie",
+                        "rank":  8
+                    }
+                ],
+    "teams":  [
+                  {
+                      "id":  "eng-arsenal",
+                      "name":  "Arsenal",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-aston-villa",
+                      "name":  "Aston Villa",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  4,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-bournemouth",
+                      "name":  "Bournemouth",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  3,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-brentford",
+                      "name":  "Brentford",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-brighton-and-hove-albion",
+                      "name":  "Brighton \u0026 Hove Albion",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  5,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-chelsea",
+                      "name":  "Chelsea",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-coventry-city",
+                      "name":  "Coventry City",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-crystal-palace",
+                      "name":  "Crystal Palace",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-everton",
+                      "name":  "Everton",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-fulham",
+                      "name":  "Fulham",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-hull-city",
+                      "name":  "Hull City",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-ipswich-town",
+                      "name":  "Ipswich Town",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  3,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-leeds-united",
+                      "name":  "Leeds United",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-liverpool",
+                      "name":  "Liverpool",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-manchester-city",
+                      "name":  "Manchester City",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  6,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-manchester-united",
+                      "name":  "Manchester United",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-newcastle-united",
+                      "name":  "Newcastle United",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-nottingham-forest",
+                      "name":  "Nottingham Forest",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-sunderland",
+                      "name":  "Sunderland",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "eng-tottenham-hotspur",
+                      "name":  "Tottenham Hotspur",
+                      "leagueId":  "eng-premier-league",
+                      "league":  "Premier League",
+                      "country":  "England",
+                      "nationality":  "England",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-ac-milan",
+                      "name":  "AC Milan",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-atalanta",
+                      "name":  "Atalanta",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  5,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-bologna",
+                      "name":  "Bologna",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  4,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-cagliari",
+                      "name":  "Cagliari",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-como",
+                      "name":  "Como",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  4,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-cremonese",
+                      "name":  "Cremonese",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-fiorentina",
+                      "name":  "Fiorentina",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-frosinone",
+                      "name":  "Frosinone",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-genoa",
+                      "name":  "Genoa",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-inter-milan",
+                      "name":  "Inter Milan",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-juventus",
+                      "name":  "Juventus",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-lazio",
+                      "name":  "Lazio",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-lecce",
+                      "name":  "Lecce",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-napoli",
+                      "name":  "Napoli",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  5,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-parma",
+                      "name":  "Parma",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-roma",
+                      "name":  "Roma",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-sassuolo",
+                      "name":  "Sassuolo",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-torino",
+                      "name":  "Torino",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-udinese",
+                      "name":  "Udinese",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "ita-venezia",
+                      "name":  "Venezia",
+                      "leagueId":  "ita-serie-a",
+                      "league":  "Serie A",
+                      "country":  "Italy",
+                      "nationality":  "Italy",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-athletic-club",
+                      "name":  "Athletic Club",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-atletico-madrid",
+                      "name":  "Atletico Madrid",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-barcelona",
+                      "name":  "Barcelona",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  7,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-celta-vigo",
+                      "name":  "Celta Vigo",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-deportivo-alaves",
+                      "name":  "Deportivo Alaves",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-elche",
+                      "name":  "Elche",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-espanyol",
+                      "name":  "Espanyol",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-getafe",
+                      "name":  "Getafe",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-girona",
+                      "name":  "Girona",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-levante",
+                      "name":  "Levante",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-mallorca",
+                      "name":  "Mallorca",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-osasuna",
+                      "name":  "Osasuna",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-rayo-vallecano",
+                      "name":  "Rayo Vallecano",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-real-betis",
+                      "name":  "Real Betis",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-real-madrid",
+                      "name":  "Real Madrid",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  7,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-real-oviedo",
+                      "name":  "Real Oviedo",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-real-sociedad",
+                      "name":  "Real Sociedad",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-sevilla",
+                      "name":  "Sevilla",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-valencia",
+                      "name":  "Valencia",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  6,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "spa-villarreal",
+                      "name":  "Villarreal",
+                      "leagueId":  "esp-la-liga",
+                      "league":  "La Liga",
+                      "country":  "Spain",
+                      "nationality":  "Spain",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-bayer-leverkusen",
+                      "name":  "Bayer Leverkusen",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  6,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-bayern-munich",
+                      "name":  "Bayern Munich",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  7,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-borussia-dortmund",
+                      "name":  "Borussia Dortmund",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-borussia-monchengladbach",
+                      "name":  "Borussia Monchengladbach",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-eintracht-frankfurt",
+                      "name":  "Eintracht Frankfurt",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-fc-augsburg",
+                      "name":  "FC Augsburg",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-fc-cologne",
+                      "name":  "FC Cologne",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-fc-schalke-04",
+                      "name":  "FC Schalke 04",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  6,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-fc-st-pauli",
+                      "name":  "FC St. Pauli",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-hamburger-sv",
+                      "name":  "Hamburger SV",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-mainz-05",
+                      "name":  "Mainz 05",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-rb-leipzig",
+                      "name":  "RB Leipzig",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  6,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-sc-freiburg",
+                      "name":  "SC Freiburg",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-tsg-hoffenheim",
+                      "name":  "TSG Hoffenheim",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-union-berlin",
+                      "name":  "Union Berlin",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  4,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-vfb-stuttgart",
+                      "name":  "VfB Stuttgart",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-vfl-wolfsburg",
+                      "name":  "VfL Wolfsburg",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "ger-werder-bremen",
+                      "name":  "Werder Bremen",
+                      "leagueId":  "ger-bundesliga",
+                      "league":  "Bundesliga",
+                      "country":  "Germany",
+                      "nationality":  "Germany",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-aj-auxerre",
+                      "name":  "AJ Auxerre",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-angers",
+                      "name":  "Angers",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-brest",
+                      "name":  "Brest",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-le-havre",
+                      "name":  "Le Havre",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-le-mans",
+                      "name":  "Le Mans",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-lens",
+                      "name":  "Lens",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-lille",
+                      "name":  "Lille",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-lorient",
+                      "name":  "Lorient",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-lyon",
+                      "name":  "Lyon",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  7,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-marseille",
+                      "name":  "Marseille",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-monaco",
+                      "name":  "Monaco",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-montpellier",
+                      "name":  "Montpellier",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-nice",
+                      "name":  "Nice",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-paris-fc",
+                      "name":  "Paris FC",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  4,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-paris-saint-germain",
+                      "name":  "Paris Saint-Germain",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  7,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-rennes",
+                      "name":  "Rennes",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-strasbourg",
+                      "name":  "Strasbourg",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-toulouse",
+                      "name":  "Toulouse",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "fra-troyes",
+                      "name":  "Troyes",
+                      "leagueId":  "fra-ligue-1",
+                      "league":  "Ligue 1",
+                      "country":  "France",
+                      "nationality":  "France",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "por-alverca",
+                      "name":  "Alverca",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "por-arouca",
+                      "name":  "Arouca",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  3,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "por-benfica",
+                      "name":  "Benfica",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "por-braga",
+                      "name":  "Braga",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "por-casa-pia",
+                      "name":  "Casa Pia",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  3,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "por-estoril-praia",
+                      "name":  "Estoril Praia",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "por-famalicao",
+                      "name":  "Famalicao",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "por-gil-vicente",
+                      "name":  "Gil Vicente",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "por-maritimo",
+                      "name":  "Maritimo",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "por-moreirense",
+                      "name":  "Moreirense",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "por-nacional",
+                      "name":  "Nacional",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "por-porto",
+                      "name":  "Porto",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "por-rio-ave",
+                      "name":  "Rio Ave",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "por-santa-clara",
+                      "name":  "Santa Clara",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "por-sporting-cp",
+                      "name":  "Sporting CP",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  7,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "por-tondela",
+                      "name":  "Tondela",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "por-vitoria-guimaraes",
+                      "name":  "Vitoria Guimaraes",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "por-vizela",
+                      "name":  "Vizela",
+                      "leagueId":  "por-primeira-liga",
+                      "league":  "Primeira Liga",
+                      "country":  "Portugal",
+                      "nationality":  "Portugal",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-anderlecht",
+                      "name":  "Anderlecht",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  7,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-antwerp",
+                      "name":  "Antwerp",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-beveren",
+                      "name":  "Beveren",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-cercle-brugge",
+                      "name":  "Cercle Brugge",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-charleroi",
+                      "name":  "Charleroi",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-club-brugge",
+                      "name":  "Club Brugge",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  6,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-genk",
+                      "name":  "Genk",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-gent",
+                      "name":  "Gent",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-kortrijk",
+                      "name":  "Kortrijk",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-la-louviere",
+                      "name":  "La Louviere",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  3,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-mechelen",
+                      "name":  "Mechelen",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-oh-leuven",
+                      "name":  "OH Leuven",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-rwdm",
+                      "name":  "RWDM",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-sint-truiden",
+                      "name":  "Sint-Truiden",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-standard-liege",
+                      "name":  "Standard Liege",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  6,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#1d5f8f",
+                                     "#2d7656"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-union-sg",
+                      "name":  "Union SG",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  5,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-westerlo",
+                      "name":  "Westerlo",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "bel-zulte-waregem",
+                      "name":  "Zulte Waregem",
+                      "leagueId":  "bel-pro-league",
+                      "league":  "Belgian Pro League",
+                      "country":  "Belgium",
+                      "nationality":  "Belgium",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "net-ado-den-haag",
+                      "name":  "ADO Den Haag",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "net-ajax",
+                      "name":  "Ajax",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#492d7c",
+                                     "#efb64d"
+                                 ]
+                  },
+                  {
+                      "id":  "net-az",
+                      "name":  "AZ",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "net-excelsior",
+                      "name":  "Excelsior",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "net-fc-groningen",
+                      "name":  "FC Groningen",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "net-fc-twente",
+                      "name":  "FC Twente",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  6,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "net-fc-utrecht",
+                      "name":  "FC Utrecht",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "net-feyenoord",
+                      "name":  "Feyenoord",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  7,
+                      "developmentLevel":  6,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "net-fortuna-sittard",
+                      "name":  "Fortuna Sittard",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "net-go-ahead-eagles",
+                      "name":  "Go Ahead Eagles",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  5,
+                      "developmentLevel":  5,
+                      "colors":  [
+                                     "#174a7c",
+                                     "#f2f0e6"
+                                 ]
+                  },
+                  {
+                      "id":  "net-nac-breda",
+                      "name":  "NAC Breda",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#2d7656",
+                                     "#365d8c"
+                                 ]
+                  },
+                  {
+                      "id":  "net-nec",
+                      "name":  "NEC",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  },
+                  {
+                      "id":  "net-pec-zwolle",
+                      "name":  "PEC Zwolle",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "net-psv",
+                      "name":  "PSV",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  7,
+                      "developmentLevel":  7,
+                      "colors":  [
+                                     "#7a2832",
+                                     "#e2c14c"
+                                 ]
+                  },
+                  {
+                      "id":  "net-sc-cambuur",
+                      "name":  "SC Cambuur",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  4,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "net-sc-heerenveen",
+                      "name":  "SC Heerenveen",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  6,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#0e4f3a",
+                                     "#d94e35"
+                                 ]
+                  },
+                  {
+                      "id":  "net-sparta-rotterdam",
+                      "name":  "Sparta Rotterdam",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  5,
+                      "developmentLevel":  4,
+                      "colors":  [
+                                     "#2f2f2f",
+                                     "#d7d2c2"
+                                 ]
+                  },
+                  {
+                      "id":  "net-volendam",
+                      "name":  "Volendam",
+                      "leagueId":  "ned-eredivisie",
+                      "league":  "Eredivisie",
+                      "country":  "Netherlands",
+                      "nationality":  "Netherlands",
+                      "youthLevel":  4,
+                      "developmentLevel":  3,
+                      "colors":  [
+                                     "#b62f2f",
+                                     "#f5f5f5"
+                                 ]
+                  }
+              ]
+}
